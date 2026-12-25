@@ -11,6 +11,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0012-integer-to-roman](https://github.com/Siddhartha0623/Leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Siddhartha0623/Leetcode/tree/master/0013-roman-to-integer) |
 | [0342-power-of-four](https://github.com/Siddhartha0623/Leetcode/tree/master/0342-power-of-four) |
+| [0672-bulb-switcher-ii](https://github.com/Siddhartha0623/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Siddhartha0623/Leetcode/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Siddhartha0623/Leetcode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Siddhartha0623/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -218,6 +219,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0136-single-number](https://github.com/Siddhartha0623/Leetcode/tree/master/0136-single-number) |
 | [0342-power-of-four](https://github.com/Siddhartha0623/Leetcode/tree/master/0342-power-of-four) |
+| [0672-bulb-switcher-ii](https://github.com/Siddhartha0623/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Siddhartha0623/Leetcode/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Siddhartha0623/Leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Trie
@@ -271,6 +273,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Siddhartha0623/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Siddhartha0623/Leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
@@ -305,6 +308,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/Siddhartha0623/Leetcode/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/Siddhartha0623/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/Siddhartha0623/Leetcode/tree/master/1096-brace-expansion-ii) |
 ## Heap (Priority Queue)
 |  |
