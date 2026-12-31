@@ -335,4 +335,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Siddhartha0623/Leetcode/tree/master/0053-maximum-subarray) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Siddhartha0623/Leetcode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
